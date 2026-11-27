@@ -5,7 +5,7 @@
 </p>
 
 ## About
-
+this is a fork, the actual game is here: https://github.com/yell0wsuit/cuttherope-dx
 _Cut the Rope DX (Decompiled Extra)_ is a fan-made enhancement of the PC version of _Cut the Rope_, originally developed by ZeptoLab. This project aims to improve the original game's codebase, add new features, and enhance the overall gaming experience.
 
 The game's source code is decompiled from the PC version, which serves as the foundation for development and feature expansion.
